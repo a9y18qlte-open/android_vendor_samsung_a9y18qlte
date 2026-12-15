@@ -746,7 +746,6 @@ PRODUCT_PACKAGES += \
     libqmi_csi \
     libqmi_encdec \
     libqmiservices \
-    libqrtr \
     libqseed3 \
     libqsocket \
     libqti-iopd-client \
@@ -906,7 +905,6 @@ PRODUCT_PACKAGES += \
     loc_launcher \
     lowi-server \
     netmgrd \
-    pd-mapper \
     pm-proxy \
     pm-service \
     qrtr-ns \
