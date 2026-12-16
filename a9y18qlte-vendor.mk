@@ -496,7 +496,6 @@ PRODUCT_PACKAGES += \
     libjpegdhw \
     libjpegdmahw \
     libjpegehw \
-    libmm-qcamera \
     libmmcamera2_c2d_module \
     libmmcamera2_cpp_module \
     libmmcamera2_iface_modules \
@@ -623,7 +622,6 @@ PRODUCT_PACKAGES += \
     libmmcamera_tuning_lookup \
     libmmcamera_videobeauty \
     libmmjpeg \
-    libmmlib2d_interface \
     libmmqjpeg_codec \
     libmmqjpegdma \
     libmpbase \
@@ -907,7 +905,6 @@ PRODUCT_PACKAGES += \
     netmgrd \
     pm-proxy \
     pm-service \
-    qrtr-ns \
     qseecomd \
     rmt_storage \
     secure_storage_daemon \
@@ -915,7 +912,6 @@ PRODUCT_PACKAGES += \
     ssr_diag \
     ssr_setup \
     subsystem_ramdump \
-    tftp_server \
     thermal-engine \
     time_daemon \
     vendor.samsung.hardware.security.wsm@1.0-service \
