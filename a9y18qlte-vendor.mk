@@ -618,7 +618,6 @@ PRODUCT_PACKAGES += \
     libmmcamera_thread_services \
     libmmcamera_truly_cma481_eeprom \
     libmmcamera_truly_cmb433_eeprom \
-    libmmcamera_tuning \
     libmmcamera_tuning_lookup \
     libmmcamera_videobeauty \
     libmmjpeg \
