@@ -1335,6 +1335,7 @@
       <data name="single_qmux_ch_conn_id_str" type="string"> rmnet0 </data>
       <data name="single_qmux_ch_name" type="string"> DATA5_CNTL </data>
 
+      <data name="rtm_rmnet_data_enabled" type="int"> 1 </data>
       <data name="tc_ul_baserate" type="int"> 155000000 </data>
       <data name="dynamic_tc_ul_baserate" type="int"> 1 </data>
       <data name="tc_ul_burst" type="int"> 25000 </data>
@@ -1345,7 +1346,7 @@
       <data name="dataformat_agg_ul_pkt" type="int"> 0 </data>
       <data name="dataformat_agg_ul_size" type="int"> 0 </data>
       <data name="dataformat_dl_data_aggregation_protocol" type="int"> 7 </data>
-      <data name="dataformat_ul_data_aggregation_protocol" type="int"> 7 </data>
+      <data name="dataformat_ul_data_aggregation_protocol" type="int"> 5 </data>
       <data name="dataformat_dl_gro_enabled" type="int"> 1 </data>
       <data name="dataformat_ul_gso_enabled" type="int"> 1 </data>
       <data name="phys_net_dev" type="string"> rmnet_ipa0 </data>
