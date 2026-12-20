@@ -12,3 +12,4 @@ contrast 0.15
 sharpen 0.8 2
 chroma_denoise 2
 sensitivity 2880 2154 2.04
+af_range 100 600
