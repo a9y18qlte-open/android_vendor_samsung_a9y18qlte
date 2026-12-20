@@ -14229,7 +14229,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libQSEEComAPI",
+                "libQSEEComFingerprint",
                 "libc++",
                 "libc",
                 "libm",
