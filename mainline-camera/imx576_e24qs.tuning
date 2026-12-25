@@ -1,6 +1,7 @@
 # Derived from the stock chromatix of this module
 black_level 64
 noise 3.6e-5 8e-9
+noise_grain 5760 4312 1
 # 1.5 A against 220 mA, measured
 flash_ratio 4.7
 gain_model sony 1024
