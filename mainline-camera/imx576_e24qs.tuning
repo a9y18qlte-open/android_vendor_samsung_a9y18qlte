@@ -16,6 +16,9 @@ contrast 0.15
 sharpen 0.8 2
 chroma_denoise 2
 sensitivity 2880 2154 2.04
+sensitivity 2880 1620 2.04
+sensitivity 1920 1080 2.04
+sensitivity 1280 720 2.04
 af_range 100 600
 af_settle 14
 awb_locus 0.4703 0.572 0.53 0.4654 0.6002 0.3619 0.8624 0.3044 1.2057 0.2243
