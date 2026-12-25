@@ -20,3 +20,5 @@ sensitivity 1280 720 2.04
 awb_locus 0.4141 0.6715 0.47 0.54 0.5329 0.4174 0.8012 0.3315 1.4232 0.2115
 luma_denoise 3.3
 lens 3.89 2.0 65.8
+# The gyroscope has the time of the frames.
+gyro_offset 0
