@@ -26,3 +26,10 @@ luma_denoise 3.3
 lens 3.93 1.7 64.8
 # Measured against the gyroscope at 30 fps (+4 ms) and 60 fps (+5 ms).
 gyro_offset 4.5
+# Dual-camera bokeh using main EEPROM 0x58 dualcal (offset 0x08EA = 2282).
+bokeh_helper /vendor/bin/a9y18qlte_bokeh_helper
+bokeh_depth_camera s5k5e9yx
+bokeh_cal_path /sys/bus/nvmem/devices/2-00580/nvmem
+bokeh_cal_offset 2282
+bokeh_cal_size 512
+bokeh_fov 72.0
