@@ -29,7 +29,7 @@ gyro_offset 4.5
 # Dual-camera bokeh using main EEPROM 0x58 dualcal (offset 0x08EA = 2282).
 bokeh_helper /vendor/bin/a9y18qlte_bokeh_helper
 bokeh_depth_camera s5k5e9yx
-bokeh_cal_path /sys/bus/nvmem/devices/2-00580/nvmem
+bokeh_cal_path /sys/bus/i2c/devices/2-0058/eeprom
 bokeh_cal_offset 2282
 bokeh_cal_size 512
 bokeh_fov 72.0
